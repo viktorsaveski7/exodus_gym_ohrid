@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "joinNow": "Join Now"
+  },
+  "hero": {
+    "title": "Exodus Gym",
+    "location": "Ohrid",
+    "subtitle": "Train hard. Stay strong. Transform your life.",
+    "cta": "Join Now",
+    "ctaSecondary": "Explore"
+  },
+  "about": {
+    "overline": "Our Story",
+    "title": "More Than a Gym",
+    "description": "Exodus Gym Ohrid is a community of determined individuals pushing their limits every day. Founded with a passion for fitness and a commitment to excellence, we provide a world-class training environment in the heart of Ohrid.",
+    "description2": "Whether you're just starting your fitness journey or you're a seasoned athlete, our professional trainers and state-of-the-art equipment are here to help you achieve your goals.",
+    "members": "500+",
+    "membersLabel": "Active Members",
+    "trainers": "8",
+    "trainersLabel": "Expert Trainers",
+    "years": "5+",
+    "yearsLabel": "Years of Excellence",
+    "programs": "12",
+    "programsLabel": "Training Programs"
+  },
+  "services": {
+    "overline": "What We Offer",
+    "title": "Our Services",
+    "items": {
+      "weight": {
+        "title": "Weight Training",
+        "description": "Build strength and muscle with our premium free weights, machines, and expert-guided programs designed for every level."
+      },
+      "cardio": {
+        "title": "Cardio",
+        "description": "Boost your endurance with our modern cardio equipment — treadmills, bikes, rowing machines and more."
+      },
+      "personal": {
+        "title": "Personal Training",
+        "description": "Get a fully customized program from a dedicated trainer, laser-focused on your personal goals and progress."
+      },
+      "group": {
+        "title": "Group Workouts",
+        "description": "Join energetic group classes — from HIIT to yoga — and train alongside a community of motivated people."
+      }
+    }
+  },
+  "trainers": {
+    "overline": "Meet the Team",
+    "title": "Our Trainers"
+  },
+  "gallery": {
+    "overline": "Inside Exodus",
+    "title": "Gallery"
+  },
+  "video": {
+    "overline": "Experience the Energy",
+    "title": "See Us in Action"
+  },
+  "contact": {
+    "overline": "Get in Touch",
+    "title": "Contact Us",
+    "address": "15th Korpus 1/1, Ohrid",
+    "phone": "075 450 585",
+    "email": "info@exodusgym.mk",
+    "hoursTitle": "Working Hours",
+    "hoursWeekdays": "Monday – Friday: 07:00 – 22:00",
+    "hoursSaturday": "Saturday: 09:00 – 20:00",
+    "hoursSunday": "Sunday: 10:00 – 18:00",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "message": "Message",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your@email.com",
+      "phonePlaceholder": "+389 ...",
+      "messagePlaceholder": "How can we help you?",
+      "send": "Send Message"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "overline": "Who We Are",
+      "title": "About Exodus Gym",
+      "subtitle": "Built for the determined. Designed for greatness."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "Our mission is to create a motivating and inclusive environment where every person — regardless of their fitness level — can achieve their personal best. We believe fitness is a lifestyle, not just a workout."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To become the premier fitness destination in Ohrid and the broader region, known for excellence in training, community spirit, and transformative results."
+    },
+    "why": {
+      "title": "Why Choose Us?",
+      "item1": "Professional, certified trainers",
+      "item2": "Modern, well-maintained equipment",
+      "item3": "Welcoming community atmosphere",
+      "item4": "Flexible membership options",
+      "item5": "Personalized training programs",
+      "item6": "Prime location in the heart of Ohrid"
+    },
+    "story": {
+      "title": "Our Story",
+      "description": "Exodus Gym was founded with a simple belief: that everyone deserves access to a world-class gym experience. Starting from humble beginnings, we've grown into one of Ohrid's most trusted fitness centers, helping hundreds of members transform their bodies and their lives."
+    }
+  },
+  "footer": {
+    "tagline": "Train hard. Stay strong.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "rights": "© {{year}} Exodus Gym Ohrid. All rights reserved."
+  }
+}

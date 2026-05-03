@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-gym-black text-white font-sans;
+    margin: 0;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  /* Primary CTA button — red fill */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-gym-red hover:bg-gym-red-dark text-white font-heading font-semibold tracking-widest uppercase px-8 py-3 transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-gym-red focus:ring-offset-2 focus:ring-offset-gym-black;
+  }
+
+  /* Secondary outline button */
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-white/40 hover:border-white text-white font-heading font-semibold tracking-widest uppercase px-8 py-3 transition-all duration-300 hover:bg-white/10 focus:outline-none;
+  }
+
+  /* Section overline text (small red label above headings) */
+  .section-overline {
+    @apply text-gym-red font-heading text-xs font-semibold uppercase tracking-[0.25em];
+  }
+
+  /* Large section heading */
+  .section-title {
+    @apply font-heading text-4xl md:text-5xl lg:text-6xl font-bold uppercase tracking-tight;
+  }
+
+  /* Form input shared styles */
+  .form-input {
+    @apply w-full bg-gym-black border border-gym-border text-white placeholder-gray-600 px-4 py-3 focus:outline-none focus:border-gym-red transition-colors duration-200;
+  }
+}
+
+
+
